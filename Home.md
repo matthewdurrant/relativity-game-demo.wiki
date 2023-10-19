@@ -8,3 +8,6 @@ A lot of games I've been playing recently (e.g. *Baldur's Gate 3*, *Tears of the
 Pondering on this, I got interested in the economics of trading and bartering. I thought it might be interesting to simulate a basic economy in a game, with actual supply and demand - where the sword seller will pay more for iron than the grocer, and the grocer will buy as many tomatoes from you as she can sell, but no more.
 
 Also, because simulating an economy didn't feel big enough, I thought it'd be fun to implement the Lorentz factor and calculate time dilation.
+
+## Thanks
+If I know anything about science and science fiction, it is probably thanks to Winchell D. Chung. His site [Atomic Rockets](https://projectrho.com/public_html/rocket/) has been a favourite of mine for many, many years and most of my ideas can probably be traced back to his collation and curation of the best of space SF.
