@@ -29,9 +29,9 @@ In my game universe everyone sitting on a planet or orbiting a star synchs their
 I'm torn between storing this date as a (literally) global variable or a variable specific to locations that only gets updated when the player arrives - which probably has something to do with the concept of an observer in physics. And once I implement a "ticking clock" to the game, the question is: If 1 second ticks by on Earth, does 1 second tick by on Alpha Centauri _at the same time_?
 
 # 3. Money (2023-10-21)
-I sat down to implement a very simple "money" property for the player and went down a rabbit hole for hours, trying to unpick exactly how money would work in a relativistic universe. (A special thanks to the Atomic Rockets page on [Future Money](https://projectrho.com/public_html/rocket/money.php). At some point I might post my exploration of the idea in full, but in short, our space traders will use as their medium of exchange:
+I sat down to implement a very simple "money" property for the player and went down a rabbit hole for hours, trying to unpick exactly how money would work in a relativistic universe. (A special thanks to the Atomic Rockets page on [Future Money](https://projectrho.com/public_html/rocket/money.php)). At some point I might post my exploration of the idea in full, but in short, our space traders will use as their medium of exchange:
 
-JPEGs of bored apes.
+**JPEGs of bored apes.**
 
 No, just kidding. In short, I think:
 - centralised banking system will be too slow
