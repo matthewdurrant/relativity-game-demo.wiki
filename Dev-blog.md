@@ -27,3 +27,22 @@ If you beam out a radio signal on 1st January 2024, travelling at the speed of l
 In my game universe everyone sitting on a planet or orbiting a star synchs their calendar to Earth time in this way - let's say there is a time signal beamed out from Earth every second. Relativistic travellers (e.g. in a spaceship) need to count their own time with their own clock. (A thought experiment to work out later - if there is a Earth time signal, and I fly away from Earth at 0.5c, what does my "Earth time" clock show?)
 
 I'm torn between storing this date as a (literally) global variable or a variable specific to locations that only gets updated when the player arrives - which probably has something to do with the concept of an observer in physics. And once I implement a "ticking clock" to the game, the question is: If 1 second ticks by on Earth, does 1 second tick by on Alpha Centauri _at the same time_?
+
+# 3. Money (2023-10-21)
+I sat down to implement a very simple "money" property for the player and went down a rabbit hole for hours, trying to unpick exactly how money would work in a relativistic universe. (A special thanks to the Atomic Rockets page on [Future Money](https://projectrho.com/public_html/rocket/money.php). At some point I might post my exploration of the idea in full, but in short, our space traders will use as their medium of exchange:
+
+JPEGs of bored apes.
+
+No, just kidding. In short, I think:
+- centralised banking system will be too slow
+- blockchain would be even slower
+- paper money would be trivial to forge
+- some kind of digitally-signed credit-chit might have limited use, but would be less popular the further you get from the issuing authority
+- any precious naturally occurring material like gold can probably be found in enormous quantities somewhere in the galaxy, massively devaluing the currency and causing an economic shock
+
+So our space traders will actually use:
+* **A decentralised interstellar peer-to-peer banking system** based on authorised letters of credit from the bank authorities in the local system that you would beam ahead of you before departing the system. 
+* * There would be a trusted network of banks, so that you could wire your balance from the First Bank of Procyon to the Sirius Credit Union and have your money ready and waiting for you when you arrive.
+* * This is better than centralised banks (because you don't have to wait for the return trip to authorise transactions) and faster than blockchain (since you are only communicating with one trusted peer, not 51% of the network). 
+* * From a gameplay perspective, this has the benefit of opening up some fun fraud opportunities because inefficiencies in the interstellar banking system could open up opportunities for things like [https://en.wikipedia.org/wiki/Check_kiting](kiting).
+* **Fuel** as a secondary currency, a commodity-based currency. Fuel would be a bad choice for a whole economy because it is consumable, but in far-flung systems where the banking network doesn't reach or isn't trusted, everyone at a space station will be able to make use of fuel. Assuming some kind of liquid or gas, it can be transferred easily and is easy to divide into arbitrary units. From a gameplay perspective, it also gives the player some difficult decisions (e.g. if I buy this much, I won't have enough fuel to get out of the system).
