@@ -51,3 +51,17 @@ So our space traders will actually use:
 * * This is better than centralised banks (because you don't have to wait for the return trip to authorise transactions) and faster than blockchain (since you are only communicating with one trusted peer, not 51% of the network). 
 * * From a gameplay perspective, this has the benefit of opening up some fun fraud opportunities because inefficiencies in the interstellar banking system could open up opportunities for things like [kiting](https://en.wikipedia.org/wiki/Check_kiting).
 * **Fuel** as a secondary currency, a commodity-based currency. Fuel would be a bad choice for a whole economy because it is consumable, but in far-flung systems where the banking network doesn't reach or isn't trusted, everyone at a space station will be able to make use of fuel. Assuming some kind of liquid or gas, it can be transferred easily and is easy to divide into arbitrary units. From a gameplay perspective, it also gives the player some difficult decisions (e.g. if I buy this much, I won't have enough fuel to get out of the system).
+
+# 4. The Fun (2023-10-23)
+I read somewhere that, when making any game, you need to come up with the most basic prototype before doing anything fancy because the most important question of all is: **Is it Fun?**
+
+That's some very good advice, because over the weekend I finished the initial prototype with buying, selling and travel, and discovered that it's not really fun.
+
+Yet.
+
+You can stock up on 100 credits of food at Sol, fly to Alpha Centauri, and sell your cargo for a 1% profit. Or a 1% loss. Because pricing is randomly generated, what I've created is basically that "Guess the number" console app in the first week of a development course.
+
+- You could implement a broadcast system, where I can see that Alpha Centauri is buying food at 100 and they sell it at 90 here, so I can make a profit carrying it over. However, now things are even more boring because I'm just selecting the highest profit from a list.
+- You could implement a Euro Truck Simulator style jobs board, where you select a job that needs doing and then you do it, but again, there's nothing interesting in that for the player.
+
+It's an interesting problem to have and I'm sure there's a solution. It just goes to show that coding the game is not even half the battle.
